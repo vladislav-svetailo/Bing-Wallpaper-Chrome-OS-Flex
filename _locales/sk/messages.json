@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Denná tapeta Bing" },
+  "appDesc": { "message": "Prehliadajte archív Obrázka dňa Bing a ukladajte tapety do aplikácie Súbory" },
+  "todayBtn": { "message": "Dnes" },
+  "todayTitle": { "message": "Späť na dnešnú tapetu" },
+  "saveBtn": { "message": "Uložiť a otvoriť Súbory" },
+  "savingBtn": { "message": "Ukladanie..." },
+  "loading": { "message": "Načítavanie..." },
+  "fetchingInfo": { "message": "Načítavanie informácií..." },
+  "loadingArchive": { "message": "Načítavanie archívu..." },
+  "loadedCount": { "message": "Načítaných fotografií: $COUNT$", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "Popis nie je k dispozícii." },
+  "openedFiles": { "message": "Otvorené v aplikácii Súbory" },
+  "saveError": { "message": "Chyba pri ukladaní" },
+  "loadError": { "message": "Chyba pri načítavaní" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ z $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "Január,Február,Marec,Apríl,Máj,Jún,Júl,August,September,Október,November,December" }
+}

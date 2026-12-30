@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Denní tapeta Bing" },
+  "appDesc": { "message": "Procházejte archiv Obrázku dne Bing a ukládejte tapety do aplikace Soubory" },
+  "todayBtn": { "message": "Dnes" },
+  "todayTitle": { "message": "Zpět na dnešní tapetu" },
+  "saveBtn": { "message": "Uložit a otevřít Soubory" },
+  "savingBtn": { "message": "Ukládání..." },
+  "loading": { "message": "Načítání..." },
+  "fetchingInfo": { "message": "Načítání informací..." },
+  "loadingArchive": { "message": "Načítání archivu..." },
+  "loadedCount": { "message": "Načteno fotografií: $COUNT$", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "Popis není k dispozici." },
+  "openedFiles": { "message": "Otevřeno v aplikaci Soubory" },
+  "saveError": { "message": "Chyba při ukládání" },
+  "loadError": { "message": "Chyba při načítání" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ z $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "Leden,Únor,Březen,Duben,Květen,Červen,Červenec,Srpen,Září,Říjen,Listopad,Prosinec" }
+}

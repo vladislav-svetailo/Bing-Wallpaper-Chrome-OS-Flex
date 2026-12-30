@@ -1,1 +1,18 @@
-
+{
+  "appName": { "message": "Bing Daily Wallpaper" },
+  "appDesc": { "message": "Browse Bing Image of the Day archive and save wallpapers to Files" },
+  "todayBtn": { "message": "Today" },
+  "todayTitle": { "message": "Back to today's wallpaper" },
+  "saveBtn": { "message": "Save & Open Files" },
+  "savingBtn": { "message": "Saving..." },
+  "loading": { "message": "Loading..." },
+  "fetchingInfo": { "message": "Fetching wallpaper info..." },
+  "loadingArchive": { "message": "Loading archive..." },
+  "loadedCount": { "message": "Loaded $COUNT$ photos", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "No description available." },
+  "openedFiles": { "message": "Opened in Files app" },
+  "saveError": { "message": "Save error" },
+  "loadError": { "message": "Loading error" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ of $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "January,February,March,April,May,June,July,August,September,October,November,December" }
+}

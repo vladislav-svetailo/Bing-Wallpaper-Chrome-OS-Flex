@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Bing Hintergrundbild des Tages" },
+  "appDesc": { "message": "Bing Bild des Tages Archiv durchsuchen und Hintergrundbilder speichern" },
+  "todayBtn": { "message": "Heute" },
+  "todayTitle": { "message": "Zurück zum heutigen Hintergrundbild" },
+  "saveBtn": { "message": "Speichern & Dateien öffnen" },
+  "savingBtn": { "message": "Speichern..." },
+  "loading": { "message": "Laden..." },
+  "fetchingInfo": { "message": "Hintergrundbild-Infos werden abgerufen..." },
+  "loadingArchive": { "message": "Archiv wird geladen..." },
+  "loadedCount": { "message": "$COUNT$ Fotos geladen", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "Keine Beschreibung verfügbar." },
+  "openedFiles": { "message": "In der Dateien-App geöffnet" },
+  "saveError": { "message": "Fehler beim Speichern" },
+  "loadError": { "message": "Ladefehler" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ von $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" }
+}

@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Bing Обои Дня" },
+  "appDesc": { "message": "Просмотр архива фото дня Bing и сохранение в приложение Файлы" },
+  "todayBtn": { "message": "Сегодня" },
+  "todayTitle": { "message": "Вернуться к сегодняшним обоям" },
+  "saveBtn": { "message": "Сохранить и открыть Файлы" },
+  "savingBtn": { "message": "Сохранение..." },
+  "loading": { "message": "Загрузка..." },
+  "fetchingInfo": { "message": "Получаем данные о фото..." },
+  "loadingArchive": { "message": "Загрузка архива..." },
+  "loadedCount": { "message": "Загружено фото: $COUNT$", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "Описание отсутствует." },
+  "openedFiles": { "message": "Папка открыта в Файлах" },
+  "saveError": { "message": "Ошибка сохранения" },
+  "loadError": { "message": "Ошибка загрузки" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ из $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "Январь,Февраль,Март,Апрель,Май,Июнь,Июль,Август,Сентябрь,Октябрь,Ноябрь,Декабрь" }
+}

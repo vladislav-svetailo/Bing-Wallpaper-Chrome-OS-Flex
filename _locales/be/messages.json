@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Bing Шпалеры Дня" },
+  "appDesc": { "message": "Прагляд архіва фота дня Bing і захаванне ў праграму Файлы" },
+  "todayBtn": { "message": "Сёння" },
+  "todayTitle": { "message": "Вярнуцца да сённяшніх шпалер" },
+  "saveBtn": { "message": "Захаваць і адкрыць Файлы" },
+  "savingBtn": { "message": "Захаванне..." },
+  "loading": { "message": "Загрузка..." },
+  "fetchingInfo": { "message": "Атрымліваем звесткі пра фота..." },
+  "loadingArchive": { "message": "Загрузка архіва..." },
+  "loadedCount": { "message": "Загружана фота: $COUNT$", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "Апісанне адсутнічае." },
+  "openedFiles": { "message": "Папка адкрыта ў Файлах" },
+  "saveError": { "message": "Памылка захавання" },
+  "loadError": { "message": "Памылка загрузкі" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ з $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "Студзень,Люты,Сакавік,Красавік,Май,Чэрвень,Ліпень,Жнівень,Верасень,Кастрычнік,Лістапад,Снежань" }
+}

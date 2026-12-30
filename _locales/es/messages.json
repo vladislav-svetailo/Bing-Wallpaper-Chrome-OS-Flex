@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Fondo de pantalla diario de Bing" },
+  "appDesc": { "message": "Explora el archivo de la imagen del día de Bing y guarda fondos" },
+  "todayBtn": { "message": "Hoy" },
+  "todayTitle": { "message": "Volver al fondo de pantalla de hoy" },
+  "saveBtn": { "message": "Guardar y abrir Archivos" },
+  "savingBtn": { "message": "Guardando..." },
+  "loading": { "message": "Cargando..." },
+  "fetchingInfo": { "message": "Obteniendo información..." },
+  "loadingArchive": { "message": "Cargando archivo..." },
+  "loadedCount": { "message": "$COUNT$ fotos cargadas", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "No hay descripción disponible." },
+  "openedFiles": { "message": "Abierto en la app Archivos" },
+  "saveError": { "message": "Error al guardar" },
+  "loadError": { "message": "Error al cargar" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ de $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "Enero,Febrero,Marzo,Abril,Mayo,Junio,Julio,Agosto,Septiembre,Octubre,Noviembre,Diciembre" }
+}

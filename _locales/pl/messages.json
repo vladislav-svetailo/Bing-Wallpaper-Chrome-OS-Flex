@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Codzienna tapeta Bing" },
+  "appDesc": { "message": "Przeglądaj archiwum Zdjęcia dnia Bing i zapisuj tapety w aplikacji Pliki" },
+  "todayBtn": { "message": "Dzisiaj" },
+  "todayTitle": { "message": "Wróć do dzisiejszej tapety" },
+  "saveBtn": { "message": "Zapisz i otwórz Pliki" },
+  "savingBtn": { "message": "Zapisywanie..." },
+  "loading": { "message": "Ładowanie..." },
+  "fetchingInfo": { "message": "Pobieranie informacji..." },
+  "loadingArchive": { "message": "Ładowanie archiwum..." },
+  "loadedCount": { "message": "Załadowano zdjęć: $COUNT$", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "Brak opisu." },
+  "openedFiles": { "message": "Otwarto w aplikacji Pliki" },
+  "saveError": { "message": "Błąd zapisu" },
+  "loadError": { "message": "Błąd ładowania" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ z $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "Styczeń,Luty,Marzec,Kwiecień,Maj,Czerwiec,Lipiec,Sierpień,Wrzesień,Październik,Listopad,Grudzień" }
+}

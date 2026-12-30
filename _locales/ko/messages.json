@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Bing 오늘의 배경화면" },
+  "appDesc": { "message": "Bing 오늘의 이미지 아카이브를 탐색하고 배경화면을 저장합니다" },
+  "todayBtn": { "message": "오늘" },
+  "todayTitle": { "message": "오늘의 배경화면으로 돌아가기" },
+  "saveBtn": { "message": "저장 및 파일 열기" },
+  "savingBtn": { "message": "저장 중..." },
+  "loading": { "message": "로딩 중..." },
+  "fetchingInfo": { "message": "배경화면 정보 가져오는 중..." },
+  "loadingArchive": { "message": "아카이브 로딩 중..." },
+  "loadedCount": { "message": "$COUNT$장의 사진 로드됨", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "설명이 없습니다." },
+  "openedFiles": { "message": "파일 앱에서 열림" },
+  "saveError": { "message": "저장 오류" },
+  "loadError": { "message": "로딩 오류" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ / $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "1월,2월,3월,4월,5월,6월,7월,8월,9월,10월,11월,12월" }
+}

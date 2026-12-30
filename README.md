@@ -5,3 +5,5 @@ Google has removed the API for installing wallpapers using third-party apps from
 THERE IS NO AUTOMATIC WALLPAPER CHANGE.
 
 If this works for you, download all the files and folders from here, preserving the folder structure (or download the ZIP file). In the Chrome browser, open chrome://extensions and click “Load unpacked extension.” Enjoy! 
+
+Translations are available for some languages, depending on your system language. In any case, you can create a language pack for your language yourself.

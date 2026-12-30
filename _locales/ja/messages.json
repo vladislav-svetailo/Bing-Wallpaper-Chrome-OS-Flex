@@ -1,0 +1,18 @@
+{
+  "appName": { "message": "Bing 今日の壁紙" },
+  "appDesc": { "message": "Bing 今日の画像のアーカイブを閲覧して壁紙を保存します" },
+  "todayBtn": { "message": "今日" },
+  "todayTitle": { "message": "今日の壁紙に戻る" },
+  "saveBtn": { "message": "保存してファイルを開く" },
+  "savingBtn": { "message": "保存中..." },
+  "loading": { "message": "読み込み中..." },
+  "fetchingInfo": { "message": "壁紙情報を取得中..." },
+  "loadingArchive": { "message": "アーカイブを読み込み中..." },
+  "loadedCount": { "message": "$COUNT$ 枚の写真を読み込みました", "placeholders": { "count": { "content": "$1" } } },
+  "noDesc": { "message": "説明はありません。" },
+  "openedFiles": { "message": "ファイルアプリで開きました" },
+  "saveError": { "message": "保存エラー" },
+  "loadError": { "message": "読み込みエラー" },
+  "badgeFormat": { "message": "$DATE$ ($CUR$ / $TOTAL$)", "placeholders": { "date": { "content": "$1" }, "cur": { "content": "$2" }, "total": { "content": "$3" } } },
+  "months": { "message": "1月,2月,3月,4月,5月,6月,7月,8月,9月,10月,11月,12月" }
+}
